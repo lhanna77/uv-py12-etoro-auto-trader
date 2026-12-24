@@ -1,0 +1,11 @@
+[
+    {
+        "symbol": "TSLA",
+        "side": "buy",
+        "amount_usd": 500.0,
+        "stop_loss_rate": 354.73,
+        "take_profit_rate": 410.74,
+        "ref_price": 373.4,
+        "rationale": "SMA20 380.99 vs SMA50 380.95 (cross signal on OneDay candles)"
+    }
+]
